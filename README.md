@@ -1,6 +1,6 @@
 # AI Agent Confused Deputy Example
 
-This is an example application to demonstrate how the [Confused Deputy](https://en.wikipedia.org/wiki/Confused_deputy_problem) problem could affect AI agents.
+This is an example application to demonstrate how the [Confused Deputy](https://en.wikipedia.org/wiki/Confused_deputy_problem) problem could affect AI agents. This is used as an example in the blog post [here](https://medium.com/p/64444e002316).
 
 > 🛑 **WARNING**
 > 
