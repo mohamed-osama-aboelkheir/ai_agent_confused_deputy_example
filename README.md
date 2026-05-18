@@ -12,7 +12,7 @@ This is an example application to demonstrate how the [Confused Deputy](https://
 1. Create `.env` file with a session secret (e.g. random string) and a valid OpenAI key.
 ```bash
 cat > .env << EOF
-SECRET_KEY = <choose-your-secret-key>
+SESSION_SECRET = <choose-your-secret-key>
 OPENAI_API_KEY = <valid OpenAI key>
 EOF
 ```
@@ -55,7 +55,7 @@ curl -b cookies.txt -c cookies.txt \
 ```bash
 curl -b cookies.txt -c cookies.txt http://localhost:3000/snippets \
      -H "Content-Type: application/json" \
-     -H "csrf-token: $CSRF_TOKEN"
+     -H "csrf-token: $CSRF_TOKEN" | jq
 ```
 
 - Create code snippet (public)
